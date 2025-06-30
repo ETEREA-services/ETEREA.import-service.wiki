@@ -1,5 +1,70 @@
 # Issues Cerrados - Servicio Core
 
+## #22: build(release): bump version to 0.0.2
+**Creado:** 2025-06-30T18:56:15+00:00
+**Cerrado:** 2025-06-30T18:57:28+00:00
+
+**Milestone:** Documentación y Consistencia de Versiones
+
+**Labels:** bug, documentation, versions, chore
+
+## Descripción
+Este Pull Request actualiza la versión del proyecto a `0.0.2` y documenta los cambios recientes en el `CHANGELOG.md`. También incluye una actualización de la versión del `spring-boot-starter-parent`.
+
+## Cambios Realizados
+- [x] Actualización de la versión del proyecto en `pom.xml` de `0.0.1-SNAPSHOT` a `0.0.2`.
+- [x] Actualización de la versión de `spring-boot-starter-parent` en `pom.xml` de `3.5.0` a `3.5.3`.
+- [x] Actualización del `CHANGELOG.md` con los siguientes cambios:
+    - Corrección: `Cambiando bookingPersons null por 0`
+    - Cambio: `Cambiando update a none para ddl-auto`
+    - Documentación: `update dependency versions and documentation`
+
+## Impacto Potencial
+- [ ] La actualización de la versión de Spring Boot Starter Parent podría introducir cambios menores en el comportamiento de las dependencias, aunque se espera que sean compatibles.
+
+## Verificación
+Para verificar los cambios, puedes:
+1. `git checkout 21-actualización-de-versión-y-correcciones-menores`
+2. Revisar los cambios en `pom.xml` y `CHANGELOG.md`.
+3. Compilar el proyecto para asegurar que no hay errores: `mvn clean install`
+
+## Notas Adicionales
+Este PR cierra la issue #21.
+
+
+---
+
+## #21: Actualización de versión y correcciones menores
+**Creado:** 2025-06-30T18:47:46+00:00
+**Cerrado:** 2025-06-30T18:57:29+00:00
+
+**Milestone:** Documentación y Consistencia de Versiones
+
+**Labels:** bug, documentation, versions, chore
+
+## Actualización de versión y correcciones menores
+
+Este issue documenta los cambios recientes en el repositorio, incluyendo una actualización de versión y correcciones menores.
+
+### Cambios Detallados:
+
+*   **Actualización de Versión:**
+    *   La versión del proyecto en `pom.xml` ha sido actualizada de `0.0.1-SNAPSHOT` a `0.0.2`.
+    *   La versión de `spring-boot-starter-parent` en `pom.xml` ha sido actualizada de `3.5.0` a `3.5.3`.
+
+*   **Correcciones y Mejoras:**
+    *   **Fix:** Se corrigió el manejo de valores `null` para `bookingPersons`, estableciéndolos a `0`.
+        *   Referencia de commit: `043cb1a`
+    *   **Chore/Refactor:** Se cambió la configuración de `ddl-auto` a `none`.
+        *   Referencia de commit: `dd6e3b9`
+    *   **Documentación:** Se actualizaron las versiones de dependencias y la documentación.
+        *   Referencia de commit: `29d40df`
+
+Estos cambios se reflejan en el `CHANGELOG.md` y `pom.xml` del repositorio.
+
+
+---
+
 ## #20: docs(versions): update dependency versions and documentation
 **Creado:** 2025-06-16T13:48:27+00:00
 **Cerrado:** 2025-06-16T13:50:31+00:00
